@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 7% 95%;
+    --foreground: 210 7% 11%;
+    --card: 40 7% 95%;
+    --card-foreground: 210 7% 11%;
+    --popover: 40 7% 95%;
+    --popover-foreground: 210 7% 11%;
+    --primary: 42 75% 45%;
+    --primary-foreground: 40 7% 95%;
+    --secondary: 210 18% 91%;
+    --secondary-foreground: 210 7% 11%;
+    --muted: 210 18% 91%;
+    --muted-foreground: 210 7% 40%;
+    --accent: 42 75% 45%;
+    --accent-foreground: 40 7% 95%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 18% 88%;
+    --input: 210 18% 88%;
+    --ring: 42 75% 45%;
+    --chart-1: 42 75% 45%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.25rem;
+    --sidebar-background: 40 7% 95%;
+    --sidebar-foreground: 210 7% 11%;
+    --sidebar-primary: 42 75% 45%;
+    --sidebar-primary-foreground: 40 7% 95%;
+    --sidebar-accent: 210 18% 91%;
+    --sidebar-accent-foreground: 210 7% 11%;
+    --sidebar-border: 210 18% 88%;
+    --sidebar-ring: 42 75% 45%;
+
+    --font-heading: 'Archivo Black', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  .dark {
+    --background: 210 7% 8%;
+    --foreground: 40 7% 95%;
+    --card: 210 7% 11%;
+    --card-foreground: 40 7% 95%;
+    --popover: 210 7% 11%;
+    --popover-foreground: 40 7% 95%;
+    --primary: 42 75% 45%;
+    --primary-foreground: 210 7% 11%;
+    --secondary: 210 7% 16%;
+    --secondary-foreground: 40 7% 95%;
+    --muted: 210 7% 16%;
+    --muted-foreground: 210 7% 60%;
+    --accent: 42 75% 45%;
+    --accent-foreground: 210 7% 11%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 210 7% 18%;
+    --input: 210 7% 18%;
+    --ring: 42 75% 45%;
+    --sidebar-background: 210 7% 8%;
+    --sidebar-foreground: 40 7% 95%;
+    --sidebar-primary: 42 75% 45%;
+    --sidebar-primary-foreground: 210 7% 11%;
+    --sidebar-accent: 210 7% 16%;
+    --sidebar-accent-foreground: 40 7% 95%;
+    --sidebar-border: 210 7% 18%;
+    --sidebar-ring: 42 75% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .font-heading {
+    font-family: var(--font-heading);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
+
+/* Scrollbar */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Blueprint grid lines */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, hsl(210 18% 88% / 0.3) 1px, transparent 1px),
+    linear-gradient(to bottom, hsl(210 18% 88% / 0.3) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
